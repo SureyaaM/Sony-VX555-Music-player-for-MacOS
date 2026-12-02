@@ -1,7 +1,7 @@
 # 🎵 Aurora
 
 **A music player for macOS that looks and feels like the Sony VX555.**
-The part you'll remember is the light — a glowing row of spectrum bars that jumps on the bass and drifts back down with weight.
+The part you'll remember is the light, a glowing row of spectrum bars that jumps on the bass and drifts back down with weight.
 
 This folder is named after the visualizer, because the visualizer is the reason the app exists. The app itself is called Aurora.
 
@@ -11,7 +11,7 @@ This folder is named after the visualizer, because the visualizer is the reason 
 
 ![Aurora — spinning record, spectrum bars and transport in motion](assets/demo.gif)
 
-*The screenshot above is the app as it looks today — Sony-inspired spectrum bars, wood deck, record player and transport. The gif above is the same run in motion.*
+*The screenshot above is the actual Sony VX555 (IMHO the greatest music system ever) The gif above is the app in motion.*
 
 ## The thing that made me build this
 
