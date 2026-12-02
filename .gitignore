@@ -1,0 +1,25 @@
+# Build output
+build/
+.build/
+
+# macOS / Xcode cruft
+.DS_Store
+Thumbs.db
+xcuserdata/
+*.dSYM/
+
+# Compiled dev-probe helpers (the .swift sources in tools/ are tracked;
+# these binaries are rebuilt by quicktest.sh as needed)
+tools/.aurora_click
+tools/.aurora_winid
+tools/.aurora_scroll
+tools/.aurora_rclick
+tools/.aurora_front
+tools/.aurora_key
+
+# Note: your real library (song paths, playlists, settings) is never in this
+# repo. It lives in ~/Library/Application Support/com.aurora.player/ and in
+# macOS UserDefaults, so it is per-user by design.
+
+# Big local recordings — the converted gif in assets/ is what ships; keep .mov out of the repo
+assets/*.mov
