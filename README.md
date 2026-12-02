@@ -23,7 +23,7 @@ Aurora's visualizer is that same feel, rebuilt: twenty-five bands of frequency t
 
 That is the star of the show. Everything else is a good music player, which it also happens to be.
 
-## What it does, the boring-but-nice part
+## What it does
 
 It plays the MP3s you already own. Point it at your Music folder or a few loose files and it builds a library. It does the ordinary things well:
 
@@ -93,18 +93,6 @@ It is one Swift package: SwiftUI for the interface, AVFoundation for the audio, 
 
 If you find a bug, open an issue. If a feature is missing that you would actually use, open one for that too.
 
-## Roadmap
-
-A few things I still want to do: split the audio and spectrum engines so I can write real unit tests for them, fold the playlists into the library file, and swap a couple of older macOS APIs for their newer versions. Nothing urgent, just the next pile of good problems.
-
-## 📖 README guide — view & edit it like GitHub does
-
-The raw file on disk looks plain, but GitHub renders it beautifully. To see the rendered version:
-
-- **In your browser** — open https://github.com/SureyaaM/Sony-VX555-Music-player-for-MacOS (or run `gh browse` from the repo). The README renders right on the repo page, with images and tables formatted exactly as GitHub shows them.
-- **To edit it directly** — click the pencil icon (✏️) next to `README.md` on that page, or go straight to https://github.com/SureyaaM/Sony-VX555-Music-player-for-MacOS/edit/main/README.md — you get a live editor with a preview pane on the right, so you can see colorful changes as you type.
-- **To preview locally** — install `grip` (`brew install grip`) and run `grip README.md`, or open the file in VS Code with Markdown Preview (Cmd+Shift+V).
-- **To add your video/gif** — drop the file into `assets/` (e.g. `assets/demo.gif`), then reference it in the README with `![alt text](assets/demo.gif)` — GitHub renders it inline, just like the screenshot above. The gif in this repo is already embedded.
 
 ## License
 
